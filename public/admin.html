@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Admin - Poções e Soluções</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <h1>Admin — Poções e Soluções</h1>
+    <nav class="nav">
+      <a href="/">Loja</a>
+      <a href="/admin.html">Admin</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="admin-panel">
+      <h2>painel admin</h2>
+
+      <!-- login simples: só mostra o painel se usuário ok -->
+      <div id="login-wrap">
+        <label>usuario</label>
+        <input id="login-user" placeholder="usuario" />
+        <label>senha</label>
+        <input id="login-pass" type="password" placeholder="senha" />
+        <button id="login-btn">entrar</button>
+        <p id="login-msg" style="color:#f88"></p>
+      </div>
+
+      <div id="admin-area" style="display:none">
+        <!-- área admin: formulário e lista -->
+        <div class="admin-top">
+          <form id="potion-form" class="admin-form">
+            <input name="name" placeholder="nome" required />
+            <textarea name="description" placeholder="descrição" required></textarea>
+            <input name="image" placeholder="url da imagem" required />
+            <input name="price" placeholder="preço" type="number" required />
+            <button type="submit">cadastrar</button>
+          </form>
+
+          <div class="admin-actions">
+            <button id="logout-btn">sair</button>
+            <p class="muted">login: admin / admin</p>
+          </div>
+        </div>
+
+        <h3>poções cadastradas</h3>
+        <div id="admin-list" class="products-grid"></div>
+      </div>
+
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="/footer-loader.js"></script>
+  <script src="/admin.js"></script>
+</body>
+</html>
