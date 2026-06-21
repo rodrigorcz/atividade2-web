@@ -2,8 +2,9 @@
   "name": "atividade2-web",
   "version": "1.0.0",
   "description": "",
-  "main": "index.js",
+  "main": "server.js",
   "scripts": {
+    "start": "node server.js",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "type": "module",
@@ -23,9 +24,5 @@
     "express": "^5.2.1",
     "sequelize": "^6.37.8",
     "sqlite3": "^6.0.1"
-  }
-  ,
-  "scripts": { 
-    "start": "node server.js"
   }
 }

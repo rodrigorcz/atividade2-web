@@ -1,3 +1,6 @@
+// A pagina de admin não possui autenticação real, pode ser acessada com login e senha "admin",
+// apenas para exemplificar o conceito de CRUD (Create, Read, Update, Delete) usando a API criada no backend
+
 // pegar poções
 async function getPotionsAdmin(){
   const r = await fetch('/potions');
@@ -18,6 +21,7 @@ function makeAdminCard(p){
     <h3>${p.name}</h3>
     <p>${p.description}</p>
     <div class="price">${p.price} moedas</div>
+    <div class="meta">Adicionado em: ${new Date(p.createdAt).toLocaleDateString('pt-BR')}</div>
     <button class="delete">remover</button>
   `;
   el.querySelector('.delete').addEventListener('click', async ()=>{

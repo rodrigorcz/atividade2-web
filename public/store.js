@@ -13,6 +13,7 @@ function makeCard(item){
     <h3>${item.name}</h3>
     <p>${item.description}</p>
     <div class="price">${item.price} moedas</div>
+    <div class="meta">Adicionado em: ${new Date(item.createdAt).toLocaleDateString('pt-BR')}</div>
     <button>comprar</button>
   `;
   return node;
