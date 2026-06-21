@@ -35,7 +35,3 @@ Organização de arquivos (resumo):
 	- `store.js`, `admin.js`, `history.js`: scripts do frontend.
 	- `styles.css`: estilos.
 
-Observações técnicas:
-- O campo `createdAt` é gerenciado pelo Sequelize; as entradas iniciais foram criadas com `createdAt: 1867-06-06`.
-- Para reconfigurar ou resetar o banco, edite `server.js` (atenção: o script atual faz `sequelize.sync({ force: true })`, que recria o banco a cada início).
-
